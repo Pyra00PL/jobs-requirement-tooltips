@@ -1,0 +1,5 @@
+{
+  "tooltip.jobsrequirementtooltips.header": "Jobs+ requirements:",
+  "tooltip.jobsrequirementtooltips.requirement": "%s: %s %s",
+  "tooltip.jobsrequirementtooltips.reload_hint": "Restrictions refresh automatically"
+}
